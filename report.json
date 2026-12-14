@@ -1,0 +1,26 @@
+{
+    "platform": {
+        "cost": 1646.15,
+        "budget": 2050.0,
+        "status": "Within budget",
+        "over_by": 0
+    },
+    "data": {
+        "cost": 1700.8,
+        "budget": 1500.0,
+        "status": "Over budget",
+        "over_by": 200.8
+    },
+    "analytics": {
+        "cost": 665.1,
+        "budget": 1000.0,
+        "status": "Within budget",
+        "over_by": 0
+    },
+    "payments": {
+        "cost": 1961.05,
+        "budget": 1950.0,
+        "status": "Over budget",
+        "over_by": 11.05
+    }
+}
